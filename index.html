@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Epey Tarzı Araç Karşılaştırma - Golf 7 / Golf 7.5 / Megane / Megane E-Tech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-wrap">
+        <div class="brand-badge">EM</div>
+        <div>
+          <div class="brand-title">Epey Tarzı Araç Karşılaştırma</div>
+          <div class="brand-subtitle">Golf 7 • Golf 7.5 • Megane 1.3 TCe • Megane E-Tech</div>
+        </div>
+      </div>
+      <div class="toolbar">
+        <input type="text" id="searchInput" placeholder="Özellik ara: masaj, 0-100, DSG, bakım, bagaj..." />
+        <button id="themeToggle" class="theme-btn">Tema</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="hero-card">
+      <div class="hero-text">
+        <span class="hero-tag">Tam Karşılaştırma</span>
+        <h1>Golf 7, Golf 7.5, Megane Sedan 1.3 TCe Touch ve Megane E-Tech Iconic</h1>
+        <p>
+          Bu sayfa teknik veriler, donanım, yıllık kullanım maliyeti, kronik arıza riski ve genel puanlama sistemini
+          tek ekranda göstermek için hazırlandı. Amaç düz konuşmak: hangi araç daha mantıklı, hangisi daha keyifli,
+          hangisi daha pahalı ve hangisi uzun vadede daha az baş ağrıtır.
+        </p>
+      </div>
+      <div class="hero-stats">
+        <div class="mini-stat"><span>Yıllık Km</span><strong>12.000</strong></div>
+        <div class="mini-stat"><span>Benzin</span><strong>62 TL/L</strong></div>
+        <div class="mini-stat"><span>Ev Şarj</span><strong>3 TL/kWh</strong></div>
+        <div class="mini-stat"><span>Dış Şarj</span><strong>15 TL/kWh</strong></div>
+      </div>
+    </section>
+
+    <section class="summary-grid">
+      <article class="summary-card highlight-green">
+        <span class="summary-label">En Düşük İşletme</span>
+        <strong>Megane E-Tech</strong>
+        <p>Evden şarj varsa açık ara en ucuz kullanım senaryosu.</p>
+      </article>
+      <article class="summary-card highlight-blue">
+        <span class="summary-label">En Dengeli Benzinli</span>
+        <strong>Megane 1.3 TCe</strong>
+        <p>Yakıt, bakım ve yaş dengesi açısından en mantıklı benzinli.</p>
+      </article>
+      <article class="summary-card highlight-orange">
+        <span class="summary-label">En Keyifli Golf</span>
+        <strong>Golf 7.5 Highline</strong>
+        <p>Performans ve kalite hissi tarafında Golf 7’den daha dolu.</p>
+      </article>
+      <article class="summary-card highlight-purple">
+        <span class="summary-label">En Yüksek Risk</span>
+        <strong>Golf 7</strong>
+        <p>Yaş, km ve DSG tarafı nedeniyle en dikkatli bakılması gereken araç.</p>
+      </article>
+    </section>
+
+    <section class="table-section">
+      <div class="section-head">
+        <h2>Teknik veriler</h2>
+        <p>Motor, performans, ölçü ve kullanım verileri</p>
+      </div>
+      <div class="table-wrap">
+        <table class="compare-table" id="compareTable">
+          <thead>
+            <tr>
+              <th>Özellik</th>
+              <th>Golf 7 1.4 TSI DSG</th>
+              <th>Golf 7.5 1.4 TSI DSG Highline</th>
+              <th>Megane 1.3 TCe Touch 2022</th>
+              <th>Megane E-Tech Iconic 2023</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="section-row"><td colspan="5">Motor ve Performans</td></tr>
+            <tr data-search="motor tipi tsi tce elektrik">
+              <td>Motor tipi</td><br>
+              <td>1.4 TSI turbo benzin</td>
+              <td>1.4 TSI ACT turbo benzin</td>
+              <td>1.3 TCe turbo benzin</td>
+              <td>Elektrik motoru</td>
+            </tr>
+            <tr data-search="güç hp beygir ps">
+              <td>Güç</td>
+              <td>122-125 hp</td>
+              <td>150 hp</td>
+              <td>140 hp</td>
+              <td>220 hp</td>
+            </tr>
+            <tr data-search="tork nm">
+              <td>Tork</td>
+              <td>200 Nm</td>
+              <td>250 Nm</td>
+              <td>240 Nm</td>
+              <td>300 Nm</td>
+            </tr>
+            <tr data-search="şanzıman dsg edc otomatik">
+              <td>Şanzıman</td>
+              <td>7 ileri DSG</td>
+              <td>7 ileri DSG</td>
+              <td>7 ileri EDC</td>
+              <td>Tek oranlı otomatik</td>
+            </tr>
+            <tr data-search="0-100 hızlanma">
+              <td>0-100 km/s</td>
+              <td>9.1 sn</td>
+              <td>8.2 sn</td>
+              <td>9.5 sn</td>
+              <td>7.4 sn</td>
+            </tr>
+            <tr data-search="maksimum hız son hız">
+              <td>Maksimum hız</td>
+              <td>204 km/s</td>
+              <td>216 km/s</td>
+              <td>200 km/s</td>
+              <td>160 km/s</td>
+            </tr>
+            <tr data-search="bagaj litre">
+              <td>Bagaj hacmi</td>
+              <td>380 L</td>
+              <td>380 L</td>
+              <td>503 L</td>
+              <td>440 L</td>
+            </tr>
+            <tr data-search="ağırlık kg">
+              <td>Ağırlık</td>
+              <td>Yaklaşık 1.250 kg</td>
+              <td>Yaklaşık 1.290 kg</td>
+              <td>Yaklaşık 1.350 kg</td>
+              <td>Yaklaşık 1.620 kg</td>
+            </tr>
+
+            <tr class="section-row"><td colspan="5">Tüketim ve Menzil</td></tr>
+            <tr data-search="tüketim şehir içi şehir dışı ortalama">
+              <td>Ortalama tüketim (%70 şehir içi / %30 şehir dışı)</td>
+              <td>7.5 L/100 km</td>
+              <td>7.5 L/100 km</td>
+              <td>6.5 L/100 km</td>
+              <td>17 kWh/100 km</td>
+            </tr>
+            <tr data-search="yıllık yakıt maliyeti">
+              <td>Yıllık yakıt / enerji maliyet / 1000 km Aylık Kullanım<i/td>
+              <td>55.800 TL</td>
+              <td>55.800 TL</td>
+              <td>48.360 TL</td>
+              <td>Ev: 6.120 TL / Dış: 30.600 TL</td>
+            </tr>
+            <tr data-search="wltp menzil gerçek menzil">
+              <td>Menzil</td>
+              <td>-</td>
+              <td>-</td>
+              <td>-</td>
+              <td>WLTP 440 km / Gerçek 352 km</td>
+            </tr>
+
+            <tr class="section-row"><td colspan="5">Yıllık Kullanım Giderleri</td></tr>
+            <tr data-search="yağ filtre polen bakım">
+              <td>Yıllık bakım</td>
+              <td>7.000 TL</td>
+              <td>7.000 TL</td>
+              <td>7.000 TL</td>
+              <td>2.000 TL</td>
+            </tr>
+            <tr data-search="balata sarf gideri">
+              <td>Balata / sarf payı</td>
+              <td>3.000 TL</td>
+              <td>3.000 TL</td>
+              <td>3.000 TL</td>
+              <td>1.000 TL</td>
+            </tr>
+            <tr data-search="trafik sigortası">
+              <td>Trafik sigortası</td>
+              <td>10.000 TL</td>
+              <td>10.000 TL</td>
+              <td>9.000 TL</td>
+              <td>10.000 TL</td>
+            </tr>
+            <tr data-search="kasko">
+              <td>Kasko</td>
+              <td>25.000 TL</td>
+              <td>25.000 TL</td>
+              <td>20.000 TL</td>
+              <td>30.000 TL</td>
+            </tr>
+            <tr data-search="yıllık toplam gider maliyet">
+              <td>Toplam yıllık gider</td>
+              <td>100.800 TL</td>
+              <td>100.800 TL</td>
+              <td>87.360 TL</td>
+              <td>Ev: 49.120 TL / Dış: 73.600 TL</td>
+            </tr>
+
+            <tr class="section-row"><td colspan="5">Donanım ve Konfor</td></tr>
+            <tr data-search="koltuk ısıtma">
+              <td>Koltuk ısıtma</td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag partial">Opsiyon olabilir</span></td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag yes">Var</span></td>
+            </tr>
+            <tr data-search="masajlı koltuk">
+              <td>Masajlı koltuk</td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag partial">Paketle olabilir</span></td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag yes">Var</span></td>
+            </tr>
+            <tr data-search="elektrikli koltuk">
+              <td>Elektrikli koltuk</td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag partial">Paketle olabilir</span></td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag yes">Var</span></td>
+            </tr>
+            <tr data-search="koltuk hafızası">
+              <td>Koltuk hafızası</td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag yes">Var</span></td>
+            </tr>
+            <tr data-search="ısıtmalı direksiyon">
+              <td>Isıtmalı direksiyon</td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag yes">Var</span></td>
+            </tr>
+            <tr data-search="carplay android auto kablosuz">
+              <td>Kablosuz Apple CarPlay / Android Auto</td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag yes">Var</span></td>
+              <td><span class="tag yes">Var</span></td>
+            </tr>
+            <tr data-search="kablosuz şarj">
+              <td>Kablosuz telefon şarjı</td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag yes">Var</span></td>
+            </tr>
+            <tr data-search="360 kamera">
+              <td>360 kamera</td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag yes">Var</span></td>
+            </tr>
+            <tr data-search="dijital gösterge">
+              <td>Dijital gösterge</td>
+              <td><span class="tag no">Yok</span></td>
+              <td><span class="tag partial">Kısmi / versiyona bağlı</span></td>
+              <td><span class="tag partial">Sınırlı</span></td>
+              <td><span class="tag yes">Var</span></td>
+            </tr>
+            <tr data-search="adaptif cruise control şerit ortalama">
+              <td>Gelişmiş sürüş destekleri</td>
+              <td><span class="tag no">Zayıf</span></td>
+              <td><span class="tag partial">Orta</span></td>
+              <td><span class="tag partial">Temel</span></td>
+              <td><span class="tag yes">Güçlü</span></td>
+            </tr>
+
+            <tr class="section-row"><td colspan="5">Kronik Arıza ve Risk</td></tr>
+            <tr data-search="dsg mekatronik kavrama su pompası turbo">
+              <td>Öne çıkan riskler</td>
+              <td>DSG, mekatronik, kavrama, su pompası</td>
+              <td>DSG, kavrama, su pompası, elektronik</td>
+              <td>Sensör, bobin, EDC küçük riskler</td>
+              <td>Elektronik / batarya dışı düşük risk</td>
+            </tr>
+            <tr data-search="risk seviyesi">
+              <td>Risk seviyesi</td>
+              <td>Orta-Yüksek</td>
+              <td>Orta</td>
+              <td>Düşük-Orta</td>
+              <td>Düşük</td>
+            </tr>
+
+            <tr class="section-row"><td colspan="5">Puanlama</td></tr>
+            <tr data-search="puan toplam">
+              <td>Genel puan / 10</td>
+              <td>6.8</td>
+              <td>7.6</td>
+              <td>8.3</td>
+              <td>9.0</td>
+            </tr>
+            <tr data-search="yorum genel karakter">
+              <td>Kısa yorum</td>
+              <td>Keyifli ama en riskli seçenek</td>
+              <td>Golf isteyen için daha doğru Golf</td>
+              <td>En mantıklı benzinli</td>
+              <td>En modern ve en ucuz işletme</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="summary-grid" style="margin-top:24px;">
+      <article class="summary-card">
+        <span class="summary-label">Golf 7 Ortalama Piyasa</span>
+        <strong>1.300.000 TL</strong>
+        <p>Model yılı aralığı: 2012 - 2018 ve 120 Binde</p>
+      </article>
+      <article class="summary-card">
+        <span class="summary-label">Golf 7.5 Ortalama Piyasa</span>
+        <strong>1.500.000 TL</strong>
+        <p>Model yılı aralığı: 2012 - 2018 ve 120 Binde</p>
+      </article>
+      <article class="summary-card">
+        <span class="summary-label">Megane 1.3 TCe Touch</span>
+        <strong>1.300.000 TL</strong>
+        <p>2022 Model Hatasız Boyasız</p>
+      </article>
+      <article class="summary-card">
+        <span class="summary-label">Megane E-Tech Iconic</span>
+        <strong>1.500.000 TL</strong>
+        <p>2024 Model Hatasız Boyasız 50 Binde</p>
+      </article>
+    </section>
+
+    <section class="cards-section">
+      <div class="section-head">
+        <h2>Hızlı karar özeti</h2>
+        <p>Dört araç için tek cümlelik karar yardımı</p>
+      </div>
+      <div class="comment-grid">
+        <article class="comment-card">
+          <h3>Golf 7</h3>
+          <p>Ortalama fiyat 1.300.000 TL kabul edildi. Model yılı aralığı 2012 - 2018 bazında düşünülüyor. Uygun fiyata Golf hissi verir ama masraf ihtimali en fazla olan araç bu.</p>
+        </article>
+        <article class="comment-card">
+          <h3>Golf 7.5 Highline</h3>
+          <p>Ortalama fiyat 1.500.000 TL kabul edildi. Model yılı aralığı 2012 - 2018 içinde daha yeni kasaya denk gelen tarafta düşünülüyor. Golf alınacaksa daha iyi duran, daha güçlü ve daha tatmin edici taraf bu.</p>
+        </article>
+        <article class="comment-card">
+          <h3>Megane 1.3 TCe</h3>
+          <p>Benzinli tarafta maliyet, yaş ve kullanım mantığı en dengeli seçenek. Bu karşılaştırmada 1.300.000 TL seviyesinde baz alındı.</p>
+        </article>
+        <article class="comment-card">
+          <h3>Megane E-Tech</h3>
+          <p>Evden şarj varsa donanım ve maliyet tarafında en mantıklı araç açık şekilde bu. Bu karşılaştırmada 1.500.000 TL seviyesinde baz alındı.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
